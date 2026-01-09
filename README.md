@@ -91,7 +91,7 @@ Ensure you have the following installed on your system:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/neet-pg-tracker.git
+   git clone https://github.com/dhanushkumar-karuppasamy/neet-pg-tracker.git
    cd neet-pg-tracker
    ```
 
